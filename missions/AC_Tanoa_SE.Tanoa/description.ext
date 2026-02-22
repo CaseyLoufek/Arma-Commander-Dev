@@ -1,0 +1,17 @@
+#include "\AC\commonDescription.inc"
+
+class Header
+{
+	gameType =  SC;
+	minPlayers =  1;
+	maxPlayers = 8;
+};
+
+briefingName 	= "Arma Commander: Malden Airfield";
+OnLoadName		= "AC: Malden Airfield";
+
+loadScreen 		= "\AC\data\AC_OW_02.paa";
+overviewPicture = "\AC\data\AC_OW_02.paa";
+author			= "Will";
+overviewText    = "Arma Commander is game mode in which you take control of battalion of troops and complete your objective. You can take control of frontline units at any time.";
+OnLoadMission	= "Invasion in northern part of Malden.";
